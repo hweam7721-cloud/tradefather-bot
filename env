@@ -1,0 +1,33 @@
+# ===================================
+# TradeFather Bot - Environment Config
+# ===================================
+
+# Server
+PORT=3000
+NODE_ENV=development
+
+# Database (MySQL / TiDB)
+DATABASE_URL=mysql://user:password@localhost:3306/tradefather
+
+# JWT Secret (generate with: openssl rand -base64 32)
+JWT_SECRET=your_super_secret_jwt_key_here
+
+# Telegram Bot
+# Get from @BotFather on Telegram
+TELEGRAM_BOT_TOKEN=8723797522:AAGSz85g8imGehGZjyESuqwCZYIUW5uVqHcyour_telegram_bot_token_here
+TELEGRAM_CHANNEL_ID=-1001234567890
+
+# Quotex API (if available)
+QUOTEX_API_KEY=your_quotex_api_key
+QUOTEX_EMAIL=your_quotex_email
+QUOTEX_PASSWORD=your_quotex_password
+
+# Pocket Option API (if available)
+POCKET_OPTION_SSID=your_pocket_option_ssid
+
+# Admin credentials
+ADMIN_EMAIL=admin@tradefather.com
+ADMIN_PASSWORD=change_this_password
+
+# Frontend URL (for CORS)
+CLIENT_URL=http://localhost:5173
